@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>무료 동영상 변환(인코딩) 도구 4종 비교 — HandBrake, Shutter Encoder, FFmpeg, VLC</title>
+<meta name="description" content="무료 동영상 변환 도구 4종을 지원 포맷, 속도, 사용 편의성, 가격 기준으로 비교했습니다.">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2870925450401317" crossorigin="anonymous"></script>
+</head>
+<body>
+<h2>무료 동영상 변환(인코딩) 도구 4종 비교 — HandBrake, Shutter Encoder, FFmpeg, VLC</h2>
+
+<p><strong>핵심 요약:</strong> 동영상 변환 도구는 파일 형식, 해상도, 용량을 바꿔 재생 호환성과 저장 공간을 개선하는 데 쓰입니다. HandBrake, Shutter Encoder, FFmpeg, VLC 4종을 지원 포맷, 사용 편의성, 하드웨어 가속, 가격 기준으로 비교합니다.</p>
+
+<h2>비교 대상 도구</h2>
+<table border="1" cellpadding="6" cellspacing="0" style="width:100%;border-collapse:collapse;margin:12px 0;">
+  <tr><th>도구</th><th>유형</th><th>플랫폼</th><th>무료 제한</th></tr>
+  <tr><td>HandBrake</td><td>오픈소스 트랜스코더</td><td>Windows, macOS, Linux</td><td>무제한 무료</td></tr>
+  <tr><td>Shutter Encoder</td><td>GUI 변환 도구</td><td>Windows, macOS, Linux</td><td>무제한 무료</td></tr>
+  <tr><td>FFmpeg</td><td>CLI/라이브러리</td><td>Windows, macOS, Linux</td><td>무제한 무료</td></tr>
+  <tr><td>VLC</td><td>미디어 플레이어+변환</td><td>Windows, macOS, Linux, 모바일</td><td>무제한 무료</td></tr>
+</table>
+
+<p>출처: <a target="_blank" href="https://handbrake.fr/">HandBrake</a> · <a target="_blank" href="https://www.shutterencoder.com/">Shutter Encoder</a> · <a target="_blank" href="https://ffmpeg.org/">FFmpeg</a> · <a target="_blank" href="https://www.videolan.org/vlc/">VLC</a></p>
+
+<h2>기능별 비교</h2>
+<table border="1" cellpadding="6" cellspacing="0" style="width:100%;border-collapse:collapse;margin:12px 0;">
+  <tr><th>기능</th><th>HandBrake</th><th>Shutter Encoder</th><th>FFmpeg</th><th>VLC</th></tr>
+  <tr><td>GUI 제공</td><td>✅</td><td>✅</td><td>❌ (CLI)</td><td>✅</td></tr>
+  <tr><td>일괄 변환</td><td>✅ (큐)</td><td>✅</td><td>✅ (스크립트)</td><td>❌ (제한적)</td></tr>
+  <tr><td>하드웨어 가속</td><td>✅ (NVENC/QSV/VideoToolbox)</td><td>✅</td><td>✅</td><td>✅ (일부)</td></tr>
+  <tr><td>프리셋 제공</td><td>✅</td><td>✅</td><td>❌</td><td>✅ (기본)</td></tr>
+  <tr><td>자막/오디오 트랙 선택</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+  <tr><td>고급 필터/편집</td><td>✅ (기본)</td><td>✅</td><td>✅ (강력)</td><td>❌</td></tr>
+  <tr><td>학습 난이도</td><td>낮음~중간</td><td>중간</td><td>높음</td><td>낮음</td></tr>
+  <tr><td>광고</td><td>없음</td><td>없음</td><td>없음</td><td>없음</td></tr>
+</table>
+
+<h2>도구별 상세 분석</h2>
+
+<h3>1. HandBrake</h3>
+<p>HandBrake는 오픈소스 동영상 트랜스코더로, DVD 리핑(비암호화 소스)과 일반 영상 변환에 널리 쓰입니다. MP4, MKV, WebM 출력과 H.264/H.265/AV1 등 코덱을 지원하며, 기기별 프리셋이 있어 초보자도 설정 부담이 적습니다. 대기열 기능으로 여러 파일을 순차 처리할 수 있고, GPU 인코딩을 켜면 변환 시간을 줄일 수 있습니다. 다만 입력 포맷은 일반적인 영상 파일에 초점이 맞춰져 있어 특수 방송 포맷 작업에는 전문 도구가 더 편할 수 있습니다.</p>
+
+<h3>2. Shutter Encoder</h3>
+<p>Shutter Encoder는 FFmpeg를 기반으로 한 GUI 도구로, 변환뿐 아니라 컷 편집, 자막 굽기, 오디오 추출, 표준 준수 출력 등 다양한 기능을 제공합니다. 전문가용 코덱과 브로드캐스트 관련 옵션이 많아 영상 제작 워크플로에 맞추기 좋습니다. 인터페이스에 옵션이 많아 처음에는 낯설 수 있지만, 자주 쓰는 설정을 저장해 반복 작업에 활용할 수 있습니다. FFmpeg 명령을 직접 다루기 부담스러운 사용자에게 실용적인 선택입니다.</p>
+
+<h3>3. FFmpeg</h3>
+<p>FFmpeg는 명령줄 기반의 멀티미디어 프레임워크로, 거의 모든 포맷과 코덱을 다룰 수 있습니다. 스크립트로 묶으면 대량 변환을 자동화하기 좋고, 세밀한 필터 체인 구성도 가능합니다. 반면 명령어 옵션이 많아 입문 장벽이 있습니다. 단순 변환은 GUI 도구로도 충분하지만, 반복 작업 자동화나 서버 환경 처리에서는 FFmpeg가 가장 유연합니다. 이 점을 고려하면 개인 사용자는 GUI 프런트엔드와 함께 쓰는 방식도 합리적입니다.</p>
+
+<h3>4. VLC</h3>
+<p>VLC는 재생기로 유명하지만 기본적인 형식 변환 기능도 내장하고 있습니다. 이미 설치된 경우 추가 프로그램 없이 간단한 변환을 빠르게 시도할 수 있다는 장점이 있습니다. 다만 일괄 처리나 세밀한 인코딩 설정은 HandBrake나 Shutter Encoder보다 불편합니다. 가끔 한두 개 파일을 다른 포맷으로 바꾸는 용도라면 충분하지만, 대량 인코딩 작업에는 전용 도구가 더 효율적입니다.</p>
+
+<h2>선택 기준</h2>
+<table border="1" cellpadding="6" cellspacing="0" style="width:100%;border-collapse:collapse;margin:12px 0;">
+  <tr><th>사용 목적</th><th>추천</th><th>이유</th></tr>
+  <tr><td>일반적인 MP4 변환/압축</td><td>HandBrake</td><td>프리셋과 큐로 쉽고 안정적</td></tr>
+  <tr><td>전문 코덱/방송 포맷 작업</td><td>Shutter Encoder</td><td>FFmpeg 기반의 폭넓은 기능</td></tr>
+  <tr><td>자동화/대량 배치 처리</td><td>FFmpeg</td><td>스크립트로 세밀한 제어 가능</td></tr>
+  <tr><td>가끔 간단히 변환</td><td>VLC</td><td>추가 설치 없이 빠르게 처리</td></tr>
+  <tr><td>초보자</td><td>HandBrake</td><td>학습 부담이 낮고 문서가 많음</td></tr>
+</table>
+
+<h2>자주 묻는 질문</h2>
+<p><strong>Q. 화질 손실 없이 변환할 수 있나요?</strong><br>코덱을 다시 인코딩하면 일반적으로 손실이 발생합니다. 무손실 코덱이나 동일 코덱 스트림 복사(remux) 옵션을 쓰면 품질 저하를 줄일 수 있지만, 파일 크기나 호환성은 달라질 수 있습니다.</p>
+<p><strong>Q. 하드웨어 가속은 언제 켜는 게 좋나요?</strong><br>속도가 중요하고 호환성 문제가 없을 때 유용합니다. 다만 같은 용량 대비 화질은 소프트웨어 인코딩이 더 나은 경우도 있으므로, 짧은 샘플로 결과를 확인하는 것이 좋습니다.</p>
+<p><strong>Q. H.264와 H.265 중 무엇을 선택해야 하나요?</strong><br>H.265(HEVC)는 같은 화질에서 용량을 줄이기 유리하지만, 오래된 기기에서는 재생 호환성이 떨어질 수 있습니다. 범용 재생은 H.264가 안전합니다.</p>
+<p><strong>Q. 온라인 변환 사이트와 무엇이 다른가요?</strong><br>로컬 도구는 파일이 내 PC에서 처리되어 개인정보 노출 위험이 적고 용량 제한도 없습니다. 온라인 도구는 편리하지만 업로드 시간과 파일 크기 제한, 보안 측면을 함께 확인해야 합니다.</p>
+
+<hr>
+<p><strong>확인일: 2026-12-07</strong> · 출처: <a target="_blank" href="https://handbrake.fr/">HandBrake</a> · <a target="_blank" href="https://www.shutterencoder.com/">Shutter Encoder</a> · <a target="_blank" href="https://ffmpeg.org/">FFmpeg</a> · <a target="_blank" href="https://www.videolan.org/vlc/">VLC</a></p>
+<p>※ 이 글은 공개된 공식 정보를 바탕으로 정리한 것입니다. 지원 포맷과 기능은 버전에 따라 달라질 수 있으므로 각 공식 사이트에서 확인하세요.</p>
+<script async="async" data-cfasync="false" src="https://bicea.org/21/217bd7d77616da099f246bc0ad772e30"></script>
+<div id="container-217bd7d77616da099f246bc0ad772e30"></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "무료 동영상 변환(인코딩) 도구 4종 비교 — HandBrake, Shutter Encoder, FFmpeg, VLC", "datePublished": "2026-12-07", "author": {"@type": "Organization", "name": "커뮤니티 큐레이션 블로그"}, "publisher": {"@type": "Organization", "name": "커뮤니티 큐레이션 블로그"}, "description": "무료 동영상 변환 도구 4종을 지원 포맷, 속도, 사용 편의성, 가격 기준으로 비교했습니다."}</script>
+<script data-cfasyc="false" src="https://bicea.org/14/422a75f2e2163a1cbe56d8aa4c1df2f8"></script>
+</body>
+</html>
