@@ -29,3 +29,4 @@
 
 - 2026-11-11 11:54 [X23] 자율 운영: 신규 가이드 2건(무료 이미지 편집 도구 비교, 무료 동영상 편집 도구 비교) 작성·게이트 11/11 통과 | 범위: posts 2 | 다음: 예약 발행·내부링크·검색설명 보완
 - 2026-12-10 10:00 [X23] 자율 운영(보조): 예약 ledger 35건 확인(최신 2026-11-20). 신규 가이드 1건 작성(무료 설문·폼 도구 비교, Google Forms/Microsoft Forms/Tally/네이버폼) 게이트 11/11 통과 | 범위: posts/2026-free-form-survey-tools-comparison-guide.html | 커밋: (아래) | 다음: 남는 시간에 가이드 1건 추가 검토
+- 2026-12-10 12:05 [X23] 자율 운영(보조): git 상태/최근 커밋 확인, 예약 ledger 35건 확인(최신 2026-11-20). 신규 가이드 1건 작성(무료 메모·노트 앱 비교, Google Keep/Notion/Obsidian/Joplin) 게이트 11/11 통과 | 범위: posts/2026-free-note-apps-comparison-guide.html | 다음: 남는 시간 가이드 1건 검토
